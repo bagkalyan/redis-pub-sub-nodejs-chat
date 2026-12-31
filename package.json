@@ -1,0 +1,16 @@
+{
+  "name": "websockettest31stdec2026",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Kalyan Bag",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ioredis": "^6.2.0",
+    "ws": "^8.23.4"
+  }
+}
